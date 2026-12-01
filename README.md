@@ -1,6 +1,6 @@
 # One-Line Tech Roast
 
-[![entry](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/oliversmith74928-oss/tech-roast-20261130/entry.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+[![entry](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
 [![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/oliversmith74928-oss/tech-roast-20261130/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
 [![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/oliversmith74928-oss/tech-roast-20261130/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
 
